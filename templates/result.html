@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cluster Result</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Cluster Prediction Result</h1>
+        
+        <h3>Predicted Cluster: {{ cluster }}</h3>
+        <h3>Cluster Visualization:</h3>
+        <img src="{{ image }}" alt="Cluster Visualization" style="width: 80%; margin-top: 20px;">
+        
+        <br><br>
+        <form action="/" method="GET">
+            <button type="submit" class="go-back-button">Go Back</button>
+        </form>
+    </div>
+</body>
+</html>
